@@ -1,0 +1,7 @@
+package school.hei.arith.endpoint.rest.exception;
+
+public class BadRequestException extends RuntimeException {
+  public BadRequestException(String message) {
+    super(message);
+  }
+}
